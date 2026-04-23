@@ -1,0 +1,341 @@
+{
+  "patients": [
+    {
+      "patient_id": "PAT-DEMO0001",
+      "name": "Rahul Sharma",
+      "age": 42,
+      "gender": "Male",
+      "created_at": "2026-03-09T18:42:01.215Z"
+    },
+    {
+      "patient_id": "PAT-DEMO0002",
+      "name": "Priya Nair",
+      "age": 35,
+      "gender": "Female",
+      "created_at": "2026-03-06T18:42:01.215Z"
+    },
+    {
+      "patient_id": "PAT-DEMO0003",
+      "name": "Arjun Mehta",
+      "age": 58,
+      "gender": "Male",
+      "created_at": "2026-03-01T18:42:01.215Z"
+    },
+    {
+      "patient_id": "PAT-DEMO0004",
+      "name": "Kavya Reddy",
+      "age": 29,
+      "gender": "Female",
+      "created_at": "2026-03-05T10:00:00.000Z"
+    },
+    {
+      "patient_id": "PAT-DEMO0005",
+      "name": "Suresh Iyer",
+      "age": 65,
+      "gender": "Male",
+      "created_at": "2026-02-20T08:30:00.000Z"
+    },
+    {
+      "patient_id": "PAT-DEMO0006",
+      "name": "Anjali Singh",
+      "age": 45,
+      "gender": "Female",
+      "created_at": "2026-02-25T09:15:00.000Z"
+    },
+    {
+      "patient_id": "PAT-DEMO0007",
+      "name": "Mohammed Farooq",
+      "age": 38,
+      "gender": "Male",
+      "created_at": "2026-03-03T14:00:00.000Z"
+    },
+    {
+      "patient_id": "PAT-DEMO0008",
+      "name": "Sneha Kulkarni",
+      "age": 52,
+      "gender": "Female",
+      "created_at": "2026-03-07T11:20:00.000Z"
+    },
+    {
+      "patient_id": "PAT-003486B7",
+      "name": "John R. Doe",
+      "created_at": "2026-03-11T19:25:09.024Z"
+    },
+    {
+      "patient_id": "PAT-D098DC6E",
+      "name": "Armando Cegnia",
+      "created_at": "2026-03-11T19:30:02.543Z"
+    },
+    {
+      "patient_id": "PAT-F59DB7D5",
+      "name": "Armando ",
+      "created_at": "2026-03-11T20:33:45.820Z"
+    }
+  ],
+  "prescriptions": [
+    {
+      "id": "RX-DEMO0001",
+      "patient_id": "PAT-DEMO0001",
+      "doctor_name": "Dr. Julian Vance",
+      "clinic": "City Health Clinic",
+      "medicines": "[{\"name\":\"Augmentin 625\",\"dosage\":\"625mg\",\"timing\":\"Twice daily after meals\"},{\"name\":\"Paracetamol 500mg\",\"dosage\":\"500mg\",\"timing\":\"As needed for fever\"}]",
+      "notes": "Complete 7-day antibiotic course. Avoid alcohol.",
+      "confidence": 0.92,
+      "created_at": "2026-03-10T18:42:01.215Z"
+    },
+    {
+      "id": "RX-DEMO0002",
+      "patient_id": "PAT-DEMO0002",
+      "doctor_name": "Dr. Sarah Jenkins",
+      "clinic": "NammaHealth Center",
+      "medicines": "[{\"name\":\"Azithromycin 500mg\",\"dosage\":\"500mg\",\"timing\":\"Once daily\"},{\"name\":\"Paracetamol 500mg\",\"dosage\":\"500mg\",\"timing\":\"Twice daily\"}]",
+      "notes": "Rest advised for 3 days.",
+      "confidence": 0.88,
+      "created_at": "2026-03-08T18:42:01.215Z"
+    },
+    {
+      "id": "RX-DEMO0003",
+      "patient_id": "PAT-DEMO0003",
+      "doctor_name": "Dr. Julian Vance",
+      "clinic": "City Health Clinic",
+      "medicines": "[{\"name\":\"Metformin 500mg\",\"dosage\":\"500mg\",\"timing\":\"Twice daily with meals\"},{\"name\":\"Atorvastatin 20mg\",\"dosage\":\"20mg\",\"timing\":\"Once at night\"},{\"name\":\"Lisinopril 10mg\",\"dosage\":\"10mg\",\"timing\":\"Once daily morning\"}]",
+      "notes": "Diabetic + hypertension management. Follow up in 4 weeks.",
+      "confidence": 0.95,
+      "created_at": "2026-03-09T14:00:00.000Z"
+    },
+    {
+      "id": "RX-DEMO0004",
+      "patient_id": "PAT-DEMO0004",
+      "doctor_name": "Dr. Sarah Jenkins",
+      "clinic": "NammaHealth Center",
+      "medicines": "[{\"name\":\"Paracetamol 500mg\",\"dosage\":\"500mg\",\"timing\":\"Every 6 hours\"},{\"name\":\"Cetirizine 10mg\",\"dosage\":\"10mg\",\"timing\":\"Once at night\"}]",
+      "notes": "Allergic rhinitis. Avoid cold drinks.",
+      "confidence": 0.87,
+      "created_at": "2026-03-07T10:30:00.000Z"
+    },
+    {
+      "id": "RX-DEMO0005",
+      "patient_id": "PAT-DEMO0005",
+      "doctor_name": "Dr. Rajesh Kumar",
+      "clinic": "Apollo Outpatient",
+      "medicines": "[{\"name\":\"Metformin 500mg\",\"dosage\":\"500mg\",\"timing\":\"Twice daily\"},{\"name\":\"Lisinopril 10mg\",\"dosage\":\"10mg\",\"timing\":\"Once daily\"}]",
+      "notes": "T2DM + hypertension. Blood glucose monitoring weekly.",
+      "confidence": 0.91,
+      "created_at": "2026-03-06T09:00:00.000Z"
+    },
+    {
+      "id": "RX-DEMO0006",
+      "patient_id": "PAT-DEMO0006",
+      "doctor_name": "Dr. Rajesh Kumar",
+      "clinic": "Apollo Outpatient",
+      "medicines": "[{\"name\":\"Atorvastatin 20mg\",\"dosage\":\"20mg\",\"timing\":\"Once at night\"},{\"name\":\"Augmentin 625\",\"dosage\":\"625mg\",\"timing\":\"Twice daily\"}]",
+      "notes": "Hyperlipidemia + acute infection. Recheck lipid panel in 6 weeks.",
+      "confidence": 0.89,
+      "created_at": "2026-03-05T16:00:00.000Z"
+    },
+    {
+      "id": "RX-DEMO0007",
+      "patient_id": "PAT-DEMO0007",
+      "doctor_name": "Dr. Julian Vance",
+      "clinic": "City Health Clinic",
+      "medicines": "[{\"name\":\"Azithromycin 500mg\",\"dosage\":\"500mg\",\"timing\":\"Once daily for 5 days\"},{\"name\":\"Paracetamol 500mg\",\"dosage\":\"500mg\",\"timing\":\"Three times daily\"}]",
+      "notes": "Community-acquired pneumonia. Bed rest mandatory.",
+      "confidence": 0.93,
+      "created_at": "2026-03-03T15:00:00.000Z"
+    },
+    {
+      "id": "RX-DEMO0008",
+      "patient_id": "PAT-DEMO0008",
+      "doctor_name": "Dr. Sarah Jenkins",
+      "clinic": "NammaHealth Center",
+      "medicines": "[{\"name\":\"Metformin 500mg\",\"dosage\":\"500mg\",\"timing\":\"Twice daily\"},{\"name\":\"Atorvastatin 20mg\",\"dosage\":\"20mg\",\"timing\":\"Once at night\"}]",
+      "notes": "Newly diagnosed T2DM. Lifestyle changes discussed.",
+      "confidence": 0.86,
+      "created_at": "2026-03-08T12:00:00.000Z"
+    },
+    {
+      "id": "RX-E0CFF7D4",
+      "patient_id": "PAT-003486B7",
+      "doctor_name": "Dr. Rajesh Kumar",
+      "clinic": "Apollo Outpatient",
+      "medicines": "[{\"name\":\"Augmentin 625\",\"dosage\":\"625mg\",\"timing\":\"Twice daily\"}]",
+      "notes": "",
+      "confidence": 1,
+      "created_at": "2026-03-11T19:25:09.024Z"
+    },
+    {
+      "id": "RX-8A7A5DA3",
+      "patient_id": "PAT-D098DC6E",
+      "doctor_name": "Dr. Sarah Jenkins",
+      "clinic": "NammaHealth Center",
+      "medicines": "[{\"name\":\"Amoxicillin\",\"dosage\":\"500mg\",\"timing\":\"1 cap 3x a day\"}]",
+      "notes": "7-day course.",
+      "confidence": 0.83,
+      "created_at": "2026-03-11T19:30:02.543Z"
+    },
+    {
+      "id": "RX-85AFDB39",
+      "patient_id": "PAT-F59DB7D5",
+      "doctor_name": "Adela Amy",
+      "clinic": "",
+      "medicines": "[{\"name\":\"Amoxicillin\",\"dosage\":\"500mg\",\"timing\":\"1 cap 3x a day\"}]",
+      "notes": "for sueen days",
+      "confidence": 0.83,
+      "created_at": "2026-03-11T20:33:45.821Z"
+    }
+  ],
+  "medicines": [
+    {
+      "id": "MED-3F2A0CB2",
+      "name": "Augmentin 625",
+      "brand_name": "Augmentin",
+      "generic_composition": "Amoxicillin + Clavulanate",
+      "strength": "625mg",
+      "dosage_form": "tablet",
+      "category": "Antibiotic",
+      "stock_quantity": 46,
+      "low_stock_threshold": 10,
+      "expiry_date": "2026-09-07",
+      "is_critical": false,
+      "critical_stock_threshold": 5,
+      "created_at": "2026-03-11T18:42:01.215Z",
+      "updated_at": "2026-03-12T09:42:29.185Z"
+    },
+    {
+      "id": "MED-B9F5BEE6",
+      "name": "Amoxyclav 625",
+      "brand_name": "Amoxyclav",
+      "generic_composition": "Amoxicillin + Clavulanate",
+      "strength": "625mg",
+      "dosage_form": "tablet",
+      "category": "Antibiotic",
+      "stock_quantity": 30,
+      "low_stock_threshold": 10,
+      "expiry_date": "2026-09-27",
+      "is_critical": false,
+      "critical_stock_threshold": 5,
+      "created_at": "2026-03-11T18:42:01.215Z",
+      "updated_at": null
+    },
+    {
+      "id": "MED-4FF959B9",
+      "name": "Metformin 500mg",
+      "brand_name": "Glucomet",
+      "generic_composition": "Metformin Hydrochloride",
+      "strength": "500mg",
+      "dosage_form": "tablet",
+      "category": "Antidiabetic",
+      "stock_quantity": 8,
+      "low_stock_threshold": 10,
+      "expiry_date": "2026-06-09",
+      "is_critical": true,
+      "critical_stock_threshold": 5,
+      "created_at": "2026-03-11T18:42:01.215Z",
+      "updated_at": null
+    },
+    {
+      "id": "MED-8290E5CB",
+      "name": "Lisinopril 10mg",
+      "brand_name": "Lisinopril",
+      "generic_composition": "Lisinopril",
+      "strength": "10mg",
+      "dosage_form": "tablet",
+      "category": "Antihypertensive",
+      "stock_quantity": 3,
+      "low_stock_threshold": 10,
+      "expiry_date": "2026-02-09",
+      "is_critical": true,
+      "critical_stock_threshold": 5,
+      "created_at": "2026-03-11T18:42:01.215Z",
+      "updated_at": null
+    },
+    {
+      "id": "MED-B4FE3D1C",
+      "name": "Atorvastatin 20mg",
+      "brand_name": "Lipitor",
+      "generic_composition": "Atorvastatin Calcium",
+      "strength": "20mg",
+      "dosage_form": "tablet",
+      "category": "Statin",
+      "stock_quantity": 25,
+      "low_stock_threshold": 10,
+      "expiry_date": "2026-03-26",
+      "is_critical": false,
+      "critical_stock_threshold": 5,
+      "created_at": "2026-03-11T18:42:01.215Z",
+      "updated_at": null
+    },
+    {
+      "id": "MED-205AD434",
+      "name": "Paracetamol 500mg",
+      "brand_name": "Calpol",
+      "generic_composition": "Paracetamol",
+      "strength": "500mg",
+      "dosage_form": "tablet",
+      "category": "Analgesic",
+      "stock_quantity": 120,
+      "low_stock_threshold": 20,
+      "expiry_date": "2027-03-11",
+      "is_critical": false,
+      "critical_stock_threshold": 10,
+      "created_at": "2026-03-11T18:42:01.215Z",
+      "updated_at": null
+    },
+    {
+      "id": "MED-695AE6EA",
+      "name": "Azithromycin 500mg",
+      "brand_name": "Azee",
+      "generic_composition": "Azithromycin",
+      "strength": "500mg",
+      "dosage_form": "tablet",
+      "category": "Antibiotic",
+      "stock_quantity": 0,
+      "low_stock_threshold": 10,
+      "expiry_date": "2026-08-08",
+      "is_critical": false,
+      "critical_stock_threshold": 5,
+      "created_at": "2026-03-11T18:42:01.215Z",
+      "updated_at": null
+    },
+    {
+      "id": "MED-CEF12345",
+      "name": "Cetirizine 10mg",
+      "brand_name": "Zyrtec",
+      "generic_composition": "Cetirizine Hydrochloride",
+      "strength": "10mg",
+      "dosage_form": "tablet",
+      "category": "Antihistamine",
+      "stock_quantity": 60,
+      "low_stock_threshold": 10,
+      "expiry_date": "2027-01-15",
+      "is_critical": false,
+      "critical_stock_threshold": 5,
+      "created_at": "2026-03-11T18:42:01.215Z",
+      "updated_at": null
+    }
+  ],
+  "dispense_records": [
+    {
+      "id": "4eb5e9b3-0957-417d-99a5-ef417925c668",
+      "prescription_id": "RX-E0CFF7D4",
+      "patient_id": "PAT-003486B7",
+      "prescribed_medicine": "Augmentin 625",
+      "dispensed_medicine_id": "MED-3F2A0CB2",
+      "is_substitute": false,
+      "quantity_dispensed": 1,
+      "pharmacist_note": "",
+      "dispensed_at": "2026-03-11T20:34:05.898Z"
+    },
+    {
+      "id": "0f403fb2-c49c-4fc0-a194-2afb71f92af9",
+      "prescription_id": "RX-E0CFF7D4",
+      "patient_id": "PAT-003486B7",
+      "prescribed_medicine": "Augmentin 625",
+      "dispensed_medicine_id": "MED-3F2A0CB2",
+      "is_substitute": false,
+      "quantity_dispensed": 1,
+      "pharmacist_note": "",
+      "dispensed_at": "2026-03-12T09:42:29.185Z"
+    }
+  ]
+}

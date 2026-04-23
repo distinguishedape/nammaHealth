@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Medical Admin Dashboard</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#0056b2",
+                        "background-light": "#f5f7f8",
+                        "background-dark": "#0f1923",
+                    },
+                    fontFamily: {
+                        "display": ["Inter"]
+                    },
+                    borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark font-display text-slate-900 dark:text-slate-100">
+<div class="flex flex-col min-h-screen max-w-md mx-auto bg-white dark:bg-slate-900 shadow-xl relative overflow-hidden">
+<!-- Header -->
+<header class="flex items-center bg-white dark:bg-slate-900 p-4 border-b border-slate-100 dark:border-slate-800 justify-between sticky top-0 z-10">
+<div class="text-primary flex size-10 items-center justify-center rounded-lg bg-primary/10">
+<span class="material-symbols-outlined">menu</span>
+</div>
+<h1 class="text-slate-900 dark:text-slate-100 text-lg font-bold leading-tight tracking-tight flex-1 ml-4">Medical Admin</h1>
+<div class="flex gap-2">
+<span class="material-symbols-outlined text-slate-500">notifications</span>
+<div class="size-8 rounded-full bg-slate-200" data-alt="Admin user profile avatar placeholder"></div>
+</div>
+</header>
+<!-- Navigation Tabs -->
+<nav class="bg-white dark:bg-slate-900 sticky top-[65px] z-10">
+<div class="flex border-b border-slate-100 dark:border-slate-800 px-4 justify-between">
+<a class="flex flex-col items-center justify-center border-b-2 border-transparent text-slate-500 py-4 flex-1 hover:text-primary transition-colors" href="#">
+<p class="text-sm font-semibold">Patients</p>
+</a>
+<a class="flex flex-col items-center justify-center border-b-2 border-primary text-primary py-4 flex-1" href="#">
+<p class="text-sm font-semibold">Doctors</p>
+</a>
+<a class="flex flex-col items-center justify-center border-b-2 border-transparent text-slate-500 py-4 flex-1 hover:text-primary transition-colors" href="#">
+<p class="text-sm font-semibold">Stock</p>
+</a>
+</div>
+</nav>
+<!-- Main Content Area -->
+<main class="flex-1 overflow-y-auto pb-24">
+<!-- Doctors Section -->
+<section class="p-4">
+<div class="flex items-center justify-between mb-4">
+<h2 class="text-slate-900 dark:text-slate-100 text-xl font-bold tracking-tight">Registered Doctors</h2>
+<button class="text-primary text-sm font-medium">View All</button>
+</div>
+<div class="space-y-3">
+<!-- Doctor Card 1 -->
+<div class="flex items-center gap-4 bg-slate-50 dark:bg-slate-800/50 p-4 rounded-xl border border-slate-100 dark:border-slate-800">
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full h-14 w-14 border-2 border-white dark:border-slate-700 shadow-sm" data-alt="Professional portrait of a female doctor in clinic" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDr7o-NTuBCeLWsQnKlaYWfYxhM_SKmk8I1BOWy1Tu3TXuiyJTkqmWSn59N9iHBxfpAPKhily0UqIIfsF0i8A43dhCXrNRNUsNW9amUedbPS57nBwa-8xwFq-Hz1tcwAg59Zz01uC-Busni4TzTTO0JgiXhUEzGJ4fLr4Xr_5AaeiOSCgADInXGZQXdRT_UNsysdK0btypQmCfPP8UK3FeCgyZInuQL4QEANuz7vxHolk_hMqOUeEmQHVMXXrRimg2i1gG83FwOZA");'></div>
+<div class="flex flex-col flex-1 justify-center">
+<p class="text-slate-900 dark:text-slate-100 text-base font-semibold">Dr. Sarah Jenkins</p>
+<p class="text-slate-500 dark:text-slate-400 text-xs">Cardiology • Floor 4</p>
+</div>
+<div class="text-right">
+<p class="text-primary text-base font-bold">12</p>
+<p class="text-slate-400 text-[10px] uppercase font-bold tracking-wider">Patients</p>
+</div>
+</div>
+<!-- Doctor Card 2 -->
+<div class="flex items-center gap-4 bg-slate-50 dark:bg-slate-800/50 p-4 rounded-xl border border-slate-100 dark:border-slate-800">
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full h-14 w-14 border-2 border-white dark:border-slate-700 shadow-sm" data-alt="Portrait of a smiling male doctor in medical uniform" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuB8wJQAuAcUecQKpa-IiIyG_URAH1d_0OJ2xgH-KdMASZsAPMNQjz-0Yt_MvdygGzTRhgy5Ubs_sPzF1_MuhjzC_9l6otIwWwxbcq96VZLF2fqa_d-0vo9VXULaxSrC04Ux2gW8vazMucg1lFRIz5DOZd2XjCjeClY5eDJ7nyJ7d0hTMMcdljsAmoN_eJV8t10GukxeDI0bP3jaz0JQFvcigK5y-jjADhdFhrdv_7ZNtgrhlEcaQPe1Hk6FJyyxPjCLzwfD8AQ4WA");'></div>
+<div class="flex flex-col flex-1 justify-center">
+<p class="text-slate-900 dark:text-slate-100 text-base font-semibold">Dr. Michael Chen</p>
+<p class="text-slate-500 dark:text-slate-400 text-xs">Neurology • Floor 2</p>
+</div>
+<div class="text-right">
+<p class="text-primary text-base font-bold">08</p>
+<p class="text-slate-400 text-[10px] uppercase font-bold tracking-wider">Patients</p>
+</div>
+</div>
+<!-- Doctor Card 3 -->
+<div class="flex items-center gap-4 bg-slate-50 dark:bg-slate-800/50 p-4 rounded-xl border border-slate-100 dark:border-slate-800">
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full h-14 w-14 border-2 border-white dark:border-slate-700 shadow-sm" data-alt="Portrait of a female pediatrician in medical office" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCNIpA9mIwXYWK1Qk-droSNdqrAjxLaeNzzj1NE9PEz6OSWt7nU1ZakCygIq71NDy9lZ9w5TuQY0Mjt33toGkBc5szSMAm4SQCdS2Fj9DMTT6CxgtALDaoZ_wsOlqp7_5bWBwImX7oaVaWZAjrjuvnHYTiy17qsbji1FEXjhkptE7liZ55SJUgIeAGZYKuUFlhbTYc61uDpPupNId5_jVTAD77LpqJ13QeaJJVp3s7TBYM3WlFJAWdaERbW4TNJzKmC4C3ovXdsGg");'></div>
+<div class="flex flex-col flex-1 justify-center">
+<p class="text-slate-900 dark:text-slate-100 text-base font-semibold">Dr. Elena Rodriguez</p>
+<p class="text-slate-500 dark:text-slate-400 text-xs">Pediatrics • Floor 1</p>
+</div>
+<div class="text-right">
+<p class="text-primary text-base font-bold">24</p>
+<p class="text-slate-400 text-[10px] uppercase font-bold tracking-wider">Patients</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Stock Overview Section -->
+<section class="p-4 mt-2">
+<div class="flex items-center justify-between mb-4">
+<h2 class="text-slate-900 dark:text-slate-100 text-xl font-bold tracking-tight">Stock Inventory</h2>
+<span class="material-symbols-outlined text-slate-400">inventory_2</span>
+</div>
+<div class="grid grid-cols-2 gap-4">
+<div class="bg-white dark:bg-slate-800 p-4 rounded-xl border border-slate-100 dark:border-slate-800 shadow-sm">
+<div class="size-10 bg-emerald-100 dark:bg-emerald-900/30 rounded-lg flex items-center justify-center text-emerald-600 mb-3">
+<span class="material-symbols-outlined">vaccines</span>
+</div>
+<p class="text-slate-500 dark:text-slate-400 text-xs font-medium">Vaccines</p>
+<p class="text-slate-900 dark:text-slate-100 text-lg font-bold">1,240</p>
+<div class="mt-2 w-full bg-slate-100 dark:bg-slate-700 h-1.5 rounded-full overflow-hidden">
+<div class="bg-emerald-500 h-full w-4/5"></div>
+</div>
+</div>
+<div class="bg-white dark:bg-slate-800 p-4 rounded-xl border border-slate-100 dark:border-slate-800 shadow-sm">
+<div class="size-10 bg-amber-100 dark:bg-amber-900/30 rounded-lg flex items-center justify-center text-amber-600 mb-3">
+<span class="material-symbols-outlined">medication</span>
+</div>
+<p class="text-slate-500 dark:text-slate-400 text-xs font-medium">Antibiotics</p>
+<p class="text-slate-900 dark:text-slate-100 text-lg font-bold">452</p>
+<div class="mt-2 w-full bg-slate-100 dark:bg-slate-700 h-1.5 rounded-full overflow-hidden">
+<div class="bg-amber-500 h-full w-1/3"></div>
+</div>
+</div>
+<div class="bg-white dark:bg-slate-800 p-4 rounded-xl border border-slate-100 dark:border-slate-800 shadow-sm">
+<div class="size-10 bg-rose-100 dark:bg-rose-900/30 rounded-lg flex items-center justify-center text-rose-600 mb-3">
+<span class="material-symbols-outlined">blood_pressure</span>
+</div>
+<p class="text-slate-500 dark:text-slate-400 text-xs font-medium">PPE Kits</p>
+<p class="text-slate-900 dark:text-slate-100 text-lg font-bold">89</p>
+<div class="mt-2 w-full bg-slate-100 dark:bg-slate-700 h-1.5 rounded-full overflow-hidden">
+<div class="bg-rose-500 h-full w-1/12"></div>
+</div>
+</div>
+<div class="bg-white dark:bg-slate-800 p-4 rounded-xl border border-slate-100 dark:border-slate-800 shadow-sm">
+<div class="size-10 bg-primary/10 rounded-lg flex items-center justify-center text-primary mb-3">
+<span class="material-symbols-outlined">fire_extinguisher</span>
+</div>
+<p class="text-slate-500 dark:text-slate-400 text-xs font-medium">Surgical Tools</p>
+<p class="text-slate-900 dark:text-slate-100 text-lg font-bold">2,105</p>
+<div class="mt-2 w-full bg-slate-100 dark:bg-slate-700 h-1.5 rounded-full overflow-hidden">
+<div class="bg-primary h-full w-3/4"></div>
+</div>
+</div>
+</div>
+</section><section class="p-4 mt-2">
+<div class="flex items-center justify-between mb-4">
+<h2 class="text-slate-900 dark:text-slate-100 text-xl font-bold tracking-tight">Stock Alerts</h2>
+<span class="material-symbols-outlined text-rose-500">warning</span>
+</div>
+<div class="space-y-3">
+<!-- Alert 1: Expired -->
+<div class="flex items-center justify-between bg-white dark:bg-slate-800 p-4 rounded-xl border border-slate-100 dark:border-slate-800 shadow-sm">
+<div class="flex flex-col">
+<p class="text-slate-900 dark:text-slate-100 text-base font-semibold">Lisinopril 10mg</p>
+<p class="text-slate-500 dark:text-slate-400 text-xs">Batch #LP-2023</p>
+</div>
+<span class="px-2 py-1 rounded text-[10px] font-bold bg-rose-100 text-rose-600 dark:bg-rose-900/30 dark:text-rose-400 uppercase tracking-wider">Expired</span>
+</div>
+<!-- Alert 2: Expires Soon -->
+<div class="flex items-center justify-between bg-white dark:bg-slate-800 p-4 rounded-xl border border-slate-100 dark:border-slate-800 shadow-sm">
+<div class="flex flex-col">
+<p class="text-slate-900 dark:text-slate-100 text-base font-semibold">Atorvastatin 20mg</p>
+<p class="text-slate-500 dark:text-slate-400 text-xs">Exp: 15 Oct 2023</p>
+</div>
+<span class="px-2 py-1 rounded text-[10px] font-bold bg-amber-100 text-amber-600 dark:bg-amber-900/30 dark:text-amber-400 uppercase tracking-wider">Expires Soon</span>
+</div>
+<!-- Alert 3: Low Stock -->
+<div class="flex items-center justify-between bg-white dark:bg-slate-800 p-4 rounded-xl border border-slate-100 dark:border-slate-800 shadow-sm">
+<div class="flex flex-col">
+<p class="text-slate-900 dark:text-slate-100 text-base font-semibold">Metformin 500mg</p>
+<p class="text-slate-500 dark:text-slate-400 text-xs">Only 12 packs left</p>
+</div>
+<span class="px-2 py-1 rounded text-[10px] font-bold bg-orange-100 text-orange-600 dark:bg-orange-900/30 dark:text-orange-400 uppercase tracking-wider">Low Stock</span>
+</div>
+</div>
+</section>
+</main>
+<!-- Bottom Navigation Bar -->
+<div class="fixed bottom-0 left-1/2 -translate-x-1/2 w-full max-w-md bg-white dark:bg-slate-900 border-t border-slate-100 dark:border-slate-800 px-4 pb-4 pt-2 flex items-center justify-around gap-2 z-20">
+<a class="flex flex-1 flex-col items-center justify-center gap-1 text-primary" href="#">
+<div class="flex h-8 items-center justify-center">
+<span class="material-symbols-outlined filled">dashboard</span>
+</div>
+<p class="text-[10px] font-bold uppercase tracking-wider">Home</p>
+</a>
+<a class="flex flex-1 flex-col items-center justify-center gap-1 text-slate-400 hover:text-primary transition-colors" href="#">
+<div class="flex h-8 items-center justify-center">
+<span class="material-symbols-outlined">group</span>
+</div>
+<p class="text-[10px] font-bold uppercase tracking-wider">Directory</p>
+</a>
+<a class="flex flex-1 flex-col items-center justify-center gap-1 text-slate-400 hover:text-primary transition-colors" href="#">
+<div class="flex h-8 items-center justify-center">
+<span class="material-symbols-outlined">inventory</span>
+</div>
+<p class="text-[10px] font-bold uppercase tracking-wider">Inventory</p>
+</a>
+<a class="flex flex-1 flex-col items-center justify-center gap-1 text-slate-400 hover:text-primary transition-colors" href="#">
+<div class="flex h-8 items-center justify-center">
+<span class="material-symbols-outlined">analytics</span>
+</div>
+<p class="text-[10px] font-bold uppercase tracking-wider">Reports</p>
+</a>
+</div>
+</div>
+</body></html>

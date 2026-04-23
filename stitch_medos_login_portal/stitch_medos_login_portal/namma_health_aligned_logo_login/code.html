@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#2b8cee",
+                        "background-light": "#f6f7f8",
+                        "background-dark": "#101922",
+                    },
+                    fontFamily: {
+                        "display": ["Inter", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+<title>Namma Health | Login</title>
+<style>
+    @import url('https://fonts.googleapis.com/css2?family=Baloo+Tamma+2:wght@800&display=swap');
+    .kannada-style {
+        font-family: 'Baloo Tamma 2', cursive;
+        position: relative;
+    }
+    /* Adding a small decorative flourish/dot similar to Kannada script */
+    .kannada-style::after {
+        content: '';
+        position: absolute;
+        top: -2px;
+        right: -4px;
+        width: 6px;
+        height: 6px;
+        background: #2b8cee;
+        border-radius: 50%;
+        opacity: 0.6;
+    }
+</style><style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+Tamma+2:wght@400;600;700&amp;display=swap" rel="stylesheet"/></head>
+<body class="bg-white font-display antialiased">
+<div class="relative flex h-screen w-full flex-col bg-white overflow-hidden">
+<!-- Minimalist Logo Section -->
+<div class="flex flex-col items-center justify-center pb-8 pt-12">
+<div class="bg-primary/10 p-3 rounded-xl mb-4">
+<span class="material-symbols-outlined text-primary text-4xl" style="">
+                    medical_services
+                </span>
+</div>
+<h1 class="text-slate-900 text-4xl font-bold tracking-tight flex items-baseline justify-center gap-2" style=""><span style="font-family: 'Baloo Tamma 2', cursive; font-weight: 800; color: #1e293b; display: inline-block; margin: 0; text-shadow: 1px 1px 0px rgba(0,0,0,0.05);">Namma</span> <span class="font-bold text-primary" style="line-height: 1;">Health</span></h1>
+<p class="text-slate-500 text-sm mt-2 font-medium" style="">Healthcare Operations System</p>
+</div>
+<div class="flex flex-col items-center px-6 max-w-4xl mx-auto w-full">
+<div class="text-center mb-8">
+<h2 class="text-slate-900 text-2xl font-semibold leading-tight mb-2" style="">Welcome back</h2>
+<p class="text-slate-500 text-base" style="">Select your workspace to continue</p>
+</div>
+<!-- Role Selection Cards Container -->
+<div class="grid md:grid-cols-3 gap-6 w-full"><!-- Doctor Block -->
+<div class="flex flex-col items-center group">
+<button class="size-24 rounded-full bg-blue-500 text-white flex items-center justify-center mb-4 shadow-lg shadow-blue-200 hover:scale-110 transition-transform duration-200" style="">
+<span class="material-symbols-outlined text-4xl font-light" style="">
+            stethoscope
+        </span>
+</button>
+<span class="text-slate-700 font-semibold tracking-wide" style="">Doctor</span>
+</div>
+<!-- Pharmacist Block -->
+<div class="flex flex-col items-center group">
+<button class="size-24 rounded-full bg-emerald-500 text-white flex items-center justify-center mb-4 shadow-lg shadow-emerald-200 hover:scale-110 transition-transform duration-200" style="">
+<span class="material-symbols-outlined text-4xl font-light" style="">
+            medication
+        </span>
+</button>
+<span class="text-slate-700 font-semibold tracking-wide" style="">Pharmacist</span>
+</div>
+<!-- Admin Block -->
+<div class="flex flex-col items-center group">
+<button class="size-24 rounded-full bg-indigo-600 text-white flex items-center justify-center mb-4 shadow-lg shadow-indigo-200 hover:scale-110 transition-transform duration-200" style="">
+<span class="material-symbols-outlined text-4xl font-light" style="">
+            admin_panel_settings
+        </span>
+</button>
+<span class="text-slate-700 font-semibold tracking-wide" style="">Admin</span>
+</div></div>
+<!-- Footer Action -->
+<div class="text-center">
+<p class="text-slate-400 text-sm" style="">Need help accessing your account?</p>
+<button class="text-primary font-medium text-sm mt-1 hover:underline" style="">Contact IT Support</button>
+</div>
+</div>
+<!-- Decorative Subtle Background Element -->
+<div class="absolute bottom-0 left-0 w-full h-1 bg-gradient-to-r from-primary/5 via-primary/40 to-primary/5"></div>
+</div>
+</body></html>

@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#0056b2",
+                        "background-light": "#f5f7f8",
+                        "background-dark": "#0f1923",
+                    },
+                    fontFamily: {
+                        "display": ["Inter", "sans-serif"]
+                    },
+                    borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<title>Doctor Dashboard</title>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display text-slate-900 dark:text-slate-100 min-h-screen flex flex-col">
+<!-- Top Navigation -->
+<header class="sticky top-0 z-50 bg-white dark:bg-slate-900 border-b border-primary/10 px-4 py-3 flex items-center justify-between">
+<div class="flex items-center gap-3">
+<div class="size-10 rounded-full bg-primary/10 flex items-center justify-center overflow-hidden border border-primary/20">
+<img class="w-full h-full object-cover" data-alt="Professional portrait of a male doctor in white coat" src="https://lh3.googleusercontent.com/aida-public/AB6AXuArjgweJL1B_EeR4L3JAsmo2dDBaP4mBH-oLziXtpuBENqR0rG6fu4ywB1wZqKAeTSrX5cg4G4ZW45ne832pnxZgySlNpBfpl--GOLA3FPdK-zE5_VMWy_7I2YQanOMgj0rz1kJDuc1x_Uu2xlOGesvVUp4EDQJEqUPzRg5D_9tdddCLqoH1Rk0288bT4sSGH55bNNMXKnBP6SzjbBbGwVruXAS-6cWLqjYD9v1-UhARpPKapNe2jQW1HYvS7J_uX7P-sG5pTJI5g"/>
+</div>
+<div>
+<p class="text-xs text-slate-500 dark:text-slate-400 font-medium">Welcome back,</p>
+<h1 class="text-sm font-bold text-primary">Dr. Julian Vance</h1>
+</div>
+</div>
+<button class="relative p-2 rounded-lg hover:bg-primary/5 transition-colors">
+<span class="material-symbols-outlined text-slate-600 dark:text-slate-300">notifications</span>
+<span class="absolute top-2 right-2 size-2 bg-red-500 rounded-full border-2 border-white dark:border-slate-900"></span>
+</button>
+</header>
+<!-- Content Area (Default: Scanner Tab UI) -->
+<main class="flex-1 overflow-y-auto pb-24">
+<!-- Tab Content: Scanner -->
+<section class="p-4 space-y-6" id="scanner-view">
+<div class="bg-white dark:bg-slate-900 rounded-xl p-4 shadow-sm border border-primary/5">
+<div class="flex items-center justify-between mb-4">
+<h2 class="text-lg font-bold">Prescription Scanner</h2>
+<span class="text-xs bg-primary/10 text-primary px-2 py-1 rounded-full font-semibold">AI Powered</span>
+</div>
+<!-- Viewfinder Area -->
+<div class="relative aspect-[4/3] bg-slate-100 dark:bg-slate-800 rounded-lg flex items-center justify-center overflow-hidden border-2 border-dashed border-primary/20">
+<div class="absolute inset-0 flex items-center justify-center opacity-40">
+<span class="material-symbols-outlined text-6xl">scan</span>
+</div>
+<div class="z-10 text-center p-6">
+<span class="material-symbols-outlined text-4xl text-primary mb-2">add_a_photo</span>
+<p class="text-sm text-slate-500">Align prescription within the frame</p>
+</div>
+<!-- Corner Brackets -->
+<div class="absolute top-4 left-4 size-6 border-t-2 border-l-2 border-primary"></div>
+<div class="absolute top-4 right-4 size-6 border-t-2 border-r-2 border-primary"></div>
+<div class="absolute bottom-4 left-4 size-6 border-b-2 border-l-2 border-primary"></div>
+<div class="absolute bottom-4 right-4 size-6 border-b-2 border-r-2 border-primary"></div>
+</div>
+<div class="mt-6 space-y-4">
+<div class="grid grid-cols-2 gap-3">
+<div class="space-y-1">
+<label class="text-[10px] uppercase tracking-wider font-bold text-slate-500">Condition</label>
+<div class="flex items-center gap-2 bg-slate-50 dark:bg-slate-800 p-3 rounded-lg border border-primary/5">
+<span class="material-symbols-outlined text-primary text-sm">health_and_safety</span>
+<input class="bg-transparent border-none p-0 text-sm font-medium focus:ring-0 w-full" type="text" value="Hypertension"/>
+</div>
+</div>
+<div class="space-y-1">
+<label class="text-[10px] uppercase tracking-wider font-bold text-slate-500">Medicine</label>
+<div class="flex items-center gap-2 bg-slate-50 dark:bg-slate-800 p-3 rounded-lg border border-primary/5">
+<span class="material-symbols-outlined text-primary text-sm">medication</span>
+<input class="bg-transparent border-none p-0 text-sm font-medium focus:ring-0 w-full" type="text" value="Lisinopril"/>
+</div>
+</div>
+</div>
+<div class="grid grid-cols-2 gap-3">
+<div class="space-y-1">
+<label class="text-[10px] uppercase tracking-wider font-bold text-slate-500">Dosage</label>
+<div class="flex items-center gap-2 bg-slate-50 dark:bg-slate-800 p-3 rounded-lg border border-primary/5">
+<span class="material-symbols-outlined text-primary text-sm">monitor_weight</span>
+<input class="bg-transparent border-none p-0 text-sm font-medium focus:ring-0 w-full" type="text" value="10mg"/>
+</div>
+</div>
+<div class="space-y-1">
+<label class="text-[10px] uppercase tracking-wider font-bold text-slate-500">Timing</label>
+<div class="flex items-center gap-2 bg-slate-50 dark:bg-slate-800 p-3 rounded-lg border border-primary/5">
+<span class="material-symbols-outlined text-primary text-sm">schedule</span>
+<input class="bg-transparent border-none p-0 text-sm font-medium focus:ring-0 w-full" type="text" value="Once daily (Morning)"/>
+</div>
+</div>
+</div>
+</div>
+<div class="mt-6 flex gap-3">
+<button class="flex-1 bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-200 py-3 rounded-xl font-bold flex items-center justify-center gap-2">
+<span class="material-symbols-outlined text-lg">close</span>
+                        Discard
+                    </button>
+<button class="flex-[2] bg-primary text-white py-3 rounded-xl font-bold flex items-center justify-center gap-2 shadow-lg shadow-primary/20">
+<span class="material-symbols-outlined text-lg">check_circle</span>
+                        Save Prescription
+                    </button>
+</div>
+</div>
+</section>
+<!-- Tab Content: Patients (Hidden by default or shown if active) -->
+<section class="p-4 space-y-4 hidden" id="patients-view">
+<div class="flex items-center justify-between mb-4">
+<h2 class="text-lg font-bold">My Patients</h2>
+<button class="p-2 rounded-full bg-primary text-white">
+<span class="material-symbols-outlined">add</span>
+</button>
+</div>
+<div class="relative">
+<span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-slate-400">search</span>
+<input class="w-full bg-white dark:bg-slate-900 border border-primary/10 rounded-xl py-3 pl-10 pr-4 text-sm focus:ring-2 focus:ring-primary/20 outline-none" placeholder="Search patients..." type="text"/>
+</div>
+<div class="space-y-3 pt-2">
+<!-- Patient Card -->
+<div class="bg-white dark:bg-slate-900 p-4 rounded-xl border border-primary/5 flex items-center gap-4 shadow-sm">
+<img class="size-12 rounded-full object-cover" data-alt="Profile photo of a female patient" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCrhdgnkGxqG0DcgFw3bfsCtW7njQp8WXHthghTa7wkS_K5ZyoT5kbsUoke7srZzaCzpLASvBEJwoASkIQr1-a1tyjiwWmMR70lawdo3fAkQ2hiaEQQlNEVHFWUYQ8_mg81DFvkX-rkVak3nxr3swSuiSykIZetr4KZrNTvRkmonjiXJvzMp3A25hBEwV16ejfsA57GhxjONZTa3hxDc6pFk9nbdu52xfVI-V-6hz4OecjQ8Om6LFLZS15aMCyupK-ePbB38HS3Cw"/>
+<div class="flex-1">
+<h4 class="font-bold text-sm">Eleanor Shellstrop</h4>
+<p class="text-xs text-slate-500">ID: #4492 • Female, 32</p>
+</div>
+<div class="text-right">
+<span class="material-symbols-outlined text-slate-400">chevron_right</span>
+</div>
+</div>
+<!-- Patient Card -->
+<div class="bg-white dark:bg-slate-900 p-4 rounded-xl border border-primary/5 flex items-center gap-4 shadow-sm">
+<img class="size-12 rounded-full object-cover" data-alt="Profile photo of a male patient" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCevbOdWx2P0-QD6hTeINMWLDlr8vUD1SrvPi8LCQg4gmUPoBowjDMb_g_jrbAAdFH6UhHiiHG_RiRA8v1XXrPPLf8Mz1juxBSk9403uTAkP37j-CZRqeXFzo8Wlv8gdiZDREKdGYA72EKVhFbgNhTlXGWs00Sl_F54BQHZj4XrOR8lIE4AR8xrCU7SH4aDd0IGprvEySesBqkL-DxZONQn-Hfy6pyjXEgcLl5zsb2uBONvXBgTrkzcgv6GNH3_NSIua5eXuIy58g"/>
+<div class="flex-1">
+<h4 class="font-bold text-sm">Chidi Anagonye</h4>
+<p class="text-xs text-slate-500">ID: #4498 • Male, 35</p>
+</div>
+<div class="text-right">
+<span class="material-symbols-outlined text-slate-400">chevron_right</span>
+</div>
+</div>
+<!-- Patient Card -->
+<div class="bg-white dark:bg-slate-900 p-4 rounded-xl border border-primary/5 flex items-center gap-4 shadow-sm">
+<img class="size-12 rounded-full object-cover" data-alt="Profile photo of a female patient with glasses" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBQyfEGDkCbefbJkG7BBqvqS2cobied0zNPOxwG8CmNdvfAYmxuSavqGW8_ljeAPX4LBM1HMsWQb4CJel9020Gyij81JzAvUCk06c63ZG-aLJTyhmLcw8_WLDgm9i93SUMzd6vYo6IcJ1aD476uFgtErciKCvU7qwR8YRKj_Zp14PbxfaoW1E3atVTQ4RSF0vK3Lo-YlYldqAq9clxyOFWFWaU4uD4r7t4vIQWI__thRHoGn9U9u512khJJNl4l0ICGZVFpwXW5IQ"/>
+<div class="flex-1">
+<h4 class="font-bold text-sm">Tahani Al-Jamil</h4>
+<p class="text-xs text-slate-500">ID: #4501 • Female, 29</p>
+</div>
+<div class="text-right">
+<span class="material-symbols-outlined text-slate-400">chevron_right</span>
+</div>
+</div>
+<!-- Patient Card -->
+<div class="bg-white dark:bg-slate-900 p-4 rounded-xl border border-primary/5 flex items-center gap-4 shadow-sm">
+<img class="size-12 rounded-full object-cover" data-alt="Profile photo of a young man smiling" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCtkkKcytIUiOT-0IF2WTY_FnsYN-XDzZZ-rjc6klsnVrsb8-9obOWwrUP5r28t1cr34JRr6BS1WfyqaxpIGCtxQCAHy2UOJnN40MFLTQCgw32hFm5jv2F1fERSy_1z7qNo9Wjy9cfMVQEmU50Qr7ot4OnEyUB9aDGgV8i_IC-bgb3ZIMnn77JUqH9zci9ARXqmRiR9xWdkIDOlOGtXm0B5KIaFhznR0Zh6_IzKGBg3Ve0Nkou_vizZs1Ybrd9AaSuB6Hc_13-guQ"/>
+<div class="flex-1">
+<h4 class="font-bold text-sm">Jason Mendoza</h4>
+<p class="text-xs text-slate-500">ID: #4510 • Male, 27</p>
+</div>
+<div class="text-right">
+<span class="material-symbols-outlined text-slate-400">chevron_right</span>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Bottom Navigation Bar -->
+<nav class="fixed bottom-0 left-0 right-0 bg-white dark:bg-slate-900 border-t border-primary/10 px-4 pb-6 pt-2 flex justify-around items-center">
+<!-- Active Tab: Scanner -->
+<a class="flex flex-col items-center gap-1 group" href="#">
+<div class="bg-primary/10 text-primary p-2 px-6 rounded-full flex items-center justify-center transition-all">
+<span class="material-symbols-outlined fill-1">scan_delete</span>
+</div>
+<p class="text-xs font-bold text-primary">Scanner</p>
+</a>
+<!-- Inactive Tab: Patients -->
+<a class="flex flex-col items-center gap-1 group" href="#">
+<div class="text-slate-400 p-2 px-6 rounded-full flex items-center justify-center transition-all group-hover:bg-primary/5">
+<span class="material-symbols-outlined">groups</span>
+</div>
+<p class="text-xs font-medium text-slate-500 group-hover:text-primary">Patients</p>
+</a>
+</nav>
+<!-- Hidden overlay for "Patients" logic toggle - Pure CSS simulation -->
+<style>
+        /* This section is just to demonstrate the different views if the UI had state */
+        /* For actual interaction, JS would handle this. CSS for visual completeness. */
+        #patients-view:target { display: block; }
+        #scanner-view:target { display: none; }
+    </style>
+</body></html>
